@@ -1,0 +1,22 @@
+================================
+     SYSTEM INFORMATION
+================================
+
+Student Name: Sanskriti Verma
+Date: Wed Dec  2 18:49:49 UTC 2026
+
+----- CPU INFORMATION -----
+Model name:                              Oryon
+
+----- MEMORY INFORMATION -----
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       548Mi       7.0Gi       4.0Mi       161Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+----- TOP 3 PROCESSES -----
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24812 15708 ?        Ss   18:26   0:00 /sbin/init
+root          89  0.0  0.1  36248 12428 ?        Ss   18:26   0:00 /usr/lib/systemd/systemd-udevd
+polkitd      828  0.0  0.2 308604 15948 ?        Ssl  18:41   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+
+System report generated successfully!
