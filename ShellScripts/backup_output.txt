@@ -1,0 +1,8 @@
+================================
+       BACKUP AUTOMATION
+================================
+Backup created successfully!
+Backup File: backup_2026-12-02_18-51-46.tar.gz
+Backup Location: /home/sanskriti/DeveloperPortfolio_Backups
+Backup Size:
+4.0K	/home/sanskriti/DeveloperPortfolio_Backups/backup_2026-12-02_18-51-46.tar.gz
